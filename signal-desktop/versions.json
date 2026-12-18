@@ -1,6 +1,6 @@
 {
-  "filename": "pool/s/signal-desktop/signal-desktop_8.38.0_amd64.deb",
-  "sha256": "77e5c530eff2dc6aa12d88bdf70259a2d526ce56b3b29a7de8e74b3955d63a79",
-  "url": "https://updates.signal.org/desktop/apt/pool/s/signal-desktop/signal-desktop_8.38.0_amd64.deb",
-  "version": "8.38.0"
+  "filename": "pool/s/signal-desktop/signal-desktop_8.39.1_amd64.deb",
+  "sha256": "d522d27b153bb5d3f81cce01ac83a2fee5162a0c5d2c34a8c26aa3462ae7e587",
+  "url": "https://updates.signal.org/desktop/apt/pool/s/signal-desktop/signal-desktop_8.39.1_amd64.deb",
+  "version": "8.39.1"
 }
